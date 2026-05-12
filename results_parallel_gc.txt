@@ -1,0 +1,12 @@
+====== BENCHMARK GLOBAL ENGENHARIA ======
+Imagem: dataset/teste.png (1080x1080)
+Núcleos detetados no CPU: 8
+----------------------------------------
+1. Sequencial (Baseline) :      27,05 ms
+2. Multithreaded Manual  :      95,82 ms | Speedup: 0,28x
+3. Thread Pool (Fixed)   :      67,90 ms | Speedup: 0,40x
+4. Fork/Join Framework   :      60,96 ms | Speedup: 0,44x
+5. CompletableFuture     :      72,53 ms | Speedup: 0,37x
+----------------------------------------
+[SUCESSO] Todos os algoritmos geraram resultados idênticos!
+========================================

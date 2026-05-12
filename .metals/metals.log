@@ -1,0 +1,436 @@
+2026.05.11 21:58:04 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization' for client Visual Studio Code 1.119.0.
+2026.05.11 21:58:04 INFO  Memory monitor started
+2026.05.11 21:58:06 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.11 21:58:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
+2026.05.11 21:58:07 WARN  no build tool detected in workspace 'C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.05.11 21:58:07 WARN  Build server is not auto-connectable.
+2026.05.11 21:58:07 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java
+2026.05.11 21:58:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
+2026.05.11 21:58:09 INFO  time: code lens generation in 2.08s
+2026.05.11 21:58:12 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java
+2026.05.11 21:58:12 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:58:12 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/core/HistogramEqualizer.java. Output:
+
+2026.05.11 21:58:12 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:58:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:58:16 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java
+2026.05.11 21:58:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:58:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:58:19 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:58:40 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:58:51 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:00 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java
+2026.05.11 21:59:00 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/sequential/SequentialEqualizer.java. Output:
+
+2026.05.11 21:59:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:01 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:02 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/sequential/SequentialEqualizer.java. Output:
+
+2026.05.11 21:59:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:04 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/sequential/SequentialEqualizer.java. Output:
+
+2026.05.11 21:59:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:04 INFO  Created report: Optional[file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/sequential/SequentialEqualizer.java]
+2026.05.11 21:59:04 INFO  QDox parse error in file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/sequential/SequentialEqualizer.java (full report at: "C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\.metals\.reports\metals-full\2026-05-11\r_qdox-error_21-59-04-824.md")
+2026.05.11 21:59:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:04 INFO  QDox parse error in file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/sequential/SequentialEqualizer.java (full report at: "C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\.metals\.reports\metals-full\2026-05-11\r_qdox-error_21-59-04-824.md")
+2026.05.11 21:59:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:05 INFO  QDox parse error in file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/sequential/SequentialEqualizer.java (full report at: "C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\.metals\.reports\metals-full\2026-05-11\r_qdox-error_21-59-04-824.md")
+2026.05.11 21:59:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:05 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java
+2026.05.11 21:59:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:12 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:12 INFO  Created report: Optional[file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/sequential/SequentialEqualizer.java]
+2026.05.11 21:59:12 INFO  empty definition using pc, found symbol in pc: _empty_/define# (full report at: "C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\.metals\.reports\metals-full\2026-05-11\r_empty-definition_21-59-12-822.md")
+2026.05.11 21:59:13 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:30 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 21:59:30 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/BenchmarkRunner.java. Output:
+
+2026.05.11 21:59:30 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:32 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/BenchmarkRunner.java. Output:
+
+2026.05.11 21:59:35 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:35 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:35 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:36 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 21:59:36 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 21:59:37 INFO  Created report: Optional[file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/BenchmarkRunner.java]
+2026.05.11 21:59:37 INFO  empty definition using pc, found symbol in pc:  (full report at: "C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\.metals\.reports\metals-full\2026-05-11\r_empty-definition_21-59-37-040.md")
+2026.05.11 21:59:40 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:40 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java
+2026.05.11 21:59:40 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:40 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:40 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:40 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:41 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:41 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:41 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:41 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 21:59:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:00:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:00:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:00:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:00:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:48 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:50 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:50 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:50 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:52 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:52 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:52 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:52 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:52 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+mai. 11, 2026 10:37:55 DA TARDE org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 161
+2026.05.11 22:37:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:56 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:37:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:01 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:01 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:01 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:10 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:10 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:10 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:38:54 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:38:54 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 22:38:54 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:38:54 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:39:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:42:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:42:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:43:08 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:43:08 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java
+2026.05.11 22:43:08 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:43:08 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:43:08 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:43:08 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:43:08 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:43:09 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:43:12 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:43:12 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:44:23 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:44:23 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:44:23 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:44:23 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:44:24 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:44:24 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:44:25 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java
+2026.05.11 22:44:25 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:16 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java
+2026.05.11 22:45:16 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/multithreaded/ExplicitThreadEqualizer.java. Output:
+
+2026.05.11 22:45:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:16 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:17 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/multithreaded/ExplicitThreadEqualizer.java. Output:
+
+2026.05.11 22:45:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:22 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java
+2026.05.11 22:45:22 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:45:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:45:31 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 22:45:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:45:36 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:45:36 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:45:36 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:45:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:45:38 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 22:45:38 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:46:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:46:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:46:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:46:49 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 22:46:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:46:50 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:47:20 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+mai. 11, 2026 10:47:20 DA TARDE org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+mai. 11, 2026 10:47:24 DA TARDE org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.11 22:47:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:47:31 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java
+2026.05.11 22:47:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:47:34 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:47:34 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java
+2026.05.11 22:47:34 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:47:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:47:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:47:53 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java
+2026.05.11 22:47:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:48:02 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:48:02 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 22:48:02 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:48:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:48:19 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:48:19 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java
+2026.05.11 22:48:19 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:48:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
+2026.05.11 22:48:21 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java
+2026.05.11 22:48:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
+2026.05.11 22:48:27 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:48:27 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java
+2026.05.11 22:48:27 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:48:42 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:48:42 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java
+2026.05.11 22:48:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.11 22:48:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 22:48:49 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 22:48:50 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:15 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:20 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:26 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:26 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:27 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:27 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:27 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:28 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:28 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:28 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:28 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:29 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:28 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:28 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:29 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:28 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:29 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:29 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:32 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:32 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:32 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:32 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:32 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:32 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:32 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:38 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:38 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:38 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:39 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:39 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 23:06:39 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:06:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:09:30 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java
+2026.05.11 23:09:30 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/ThreadPool/ThreadPoolEqualizer.java. Output:
+
+2026.05.11 23:09:30 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:30 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:30 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:30 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:30 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:31 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/ThreadPool/ThreadPoolEqualizer.java. Output:
+
+2026.05.11 23:09:34 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java
+2026.05.11 23:09:34 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:55 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java
+2026.05.11 23:09:55 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/forkjoin/ForkJoinEqualizer.java. Output:
+
+2026.05.11 23:09:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:56 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:56 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:56 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:09:56 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/forkjoin/ForkJoinEqualizer.java. Output:
+
+2026.05.11 23:10:21 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java
+2026.05.11 23:10:21 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/async/CompletableFutureEqualizer.java. Output:
+
+2026.05.11 23:10:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:21 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:22 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/async/CompletableFutureEqualizer.java. Output:
+
+2026.05.11 23:10:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:37 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java
+2026.05.11 23:10:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:42 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:42 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:42 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:43 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java
+2026.05.11 23:10:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:53 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java
+2026.05.11 23:10:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:55 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:55 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/forkjoin/ForkJoinEqualizer.java. Output:
+
+2026.05.11 23:10:56 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:10:56 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java
+2026.05.11 23:10:56 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:03 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:03 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java
+2026.05.11 23:11:03 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:03 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:03 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:05 WARN  Running javac-semanticdb failed for file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/async/CompletableFutureEqualizer.java. Output:
+
+2026.05.11 23:11:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:05 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java
+2026.05.11 23:11:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:11 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java
+2026.05.11 23:11:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:19 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:19 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:22 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:23 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:24 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:24 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:24 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:24 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java
+2026.05.11 23:11:25 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:25 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:25 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:11:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:45 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 23:11:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:46 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:47 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:47 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:47 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:48 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:49 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 23:11:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:52 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:11:53 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:00 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:01 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:01 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:03 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:03 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:03 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:03 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:05 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:04 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:07 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:08 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:08 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:09 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:09 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:09 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:10 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:09 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:12 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:11 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:13 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:13 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:13 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:14 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:14 INFO  Created report: Optional[file:///C:/Users/Miguel/OneDrive/Documentos/GitHub/smd-histogram-equalization/src/BenchmarkRunner.java]
+2026.05.11 23:12:14 INFO  empty definition using pc, found symbol in pc:  (full report at: "C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\.metals\.reports\metals-full\2026-05-11\r_empty-definition_23-12-14-792.md")
+2026.05.11 23:12:14 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:14 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 23:12:15 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:37 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:38 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:38 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:38 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:38 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:39 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:39 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:39 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:39 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:39 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:41 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:41 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:41 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:42 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:42 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:44 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:44 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:44 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:46 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:46 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:46 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:46 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java
+2026.05.11 23:12:47 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:12:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.11 23:28:24 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.11 23:28:24 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java
+2026.05.11 23:28:24 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
