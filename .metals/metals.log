@@ -897,3 +897,23 @@ WARNING: Unmatched cancel notification for request id 2114
 2026.05.12 23:03:29 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\SuperBenchmark.java
 2026.05.12 23:03:30 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\SuperBenchmark.java. Using fallback presentation compiler.
 2026.05.12 23:03:31 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\SuperBenchmark.java. Using fallback presentation compiler.
+2026.05.12 23:13:41 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\BenchmarkRunner.java. Using fallback presentation compiler.
+2026.05.12 23:13:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\ThreadPool\ThreadPoolEqualizer.java. Using fallback presentation compiler.
+2026.05.12 23:13:43 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\forkjoin\ForkJoinEqualizer.java. Using fallback presentation compiler.
+2026.05.12 23:13:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\SuperBenchmark.java. Using fallback presentation compiler.
+2026.05.12 23:13:45 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\SuperBenchmark.java
+2026.05.12 23:13:45 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\SuperBenchmark.java. Using fallback presentation compiler.
+2026.05.12 23:13:46 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\SuperBenchmark.java. Using fallback presentation compiler.
+2026.05.12 23:13:46 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.12 23:13:46 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java
+2026.05.12 23:13:46 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.12 23:13:47 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\multithreaded\ExplicitThreadEqualizer.java. Using fallback presentation compiler.
+2026.05.12 23:13:47 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\sequential\SequentialEqualizer.java. Using fallback presentation compiler.
+2026.05.12 23:13:47 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
+2026.05.12 23:13:48 WARN  no build target for: C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java
+2026.05.12 23:13:47 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
+2026.05.12 23:13:48 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
+2026.05.12 23:13:49 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
+2026.05.12 23:13:50 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\async\CompletableFutureEqualizer.java. Using fallback presentation compiler.
+2026.05.12 23:13:51 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\HistogramEqualizer.java. Using fallback presentation compiler.
+2026.05.12 23:13:52 INFO  no build target found for C:\Users\Miguel\OneDrive\Documentos\GitHub\smd-histogram-equalization\src\core\ImageUtils.java. Using fallback presentation compiler.
