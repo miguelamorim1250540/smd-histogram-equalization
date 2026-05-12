@@ -7,93 +7,102 @@ import java.util.concurrent.atomic.AtomicIntegerArray;
 
 public class ForkJoinEqualizer implements HistogramEqualizer {
     private final ForkJoinPool pool;
-    private static final int THRESHOLD = 64; // Número mínimo de linhas para dividir a tarefa
+    
+    // Limite de linhas para parar de dividir a tarefa (threshold)
+    private static final int LIMITE_LINHAS = 64; 
 
     public ForkJoinEqualizer() {
         this.pool = new ForkJoinPool();
     }
 
     @Override
-    public int[][] equalize(int[][] image) {
-        int height = image.length;
-        int width = image[0].length;
-        int totalPixels = height * width;
+    public int[][] equalize(int[][] imagem) {
+        int alt = imagem.length;
+        int larg = imagem.length;
+        int totalPixeis = alt * larg;
 
-        // --- FASE 1: Histograma ---
-        AtomicIntegerArray atomicHist = new AtomicIntegerArray(256);
-        pool.invoke(new HistogramTask(image, 0, height, width, atomicHist));
+        // Fase 1: Disparar contagem do histograma recursivo
+        AtomicIntegerArray histAtomico = new AtomicIntegerArray(256);
+        pool.invoke(new TarefaHistograma(imagem, 0, alt, larg, histAtomico));
 
-        // --- FASE 2: Sequencial ---
+        // Fase 2: Calcular a CDF em sequencial (obrigatorio devido a dependencia)
         int[] cdf = new int[256];
-        cdf[0] = atomicHist.get(0);
+        cdf[0] = histAtomico.get(0);
         for (int i = 1; i < 256; i++) {
-            cdf[i] = cdf[i - 1] + atomicHist.get(i);
+            cdf[i] = cdf[i - 1] + histAtomico.get(i);
         }
 
-        int cdfMin = 0;
+
+        int cdfMinimo = 0;
         for (int i = 0; i < 256; i++) {
             if (cdf[i] > 0) {
-                cdfMin = cdf[i];
+                cdfMinimo = cdf[i];
                 break;
             }
         }
 
-        // --- FASE 3: Mapeamento ---
-        int[][] equalizedImage = new int[height][width];
-        pool.invoke(new MapTask(image, equalizedImage, 0, height, width, cdf, cdfMin, totalPixels));
+        // Fase 3: Disparar mapeamento da nova imagem em paralelo
+        int[][] res = new int[alt][larg];
+        pool.invoke(new TarefaMapeamento(imagem, res, 0, alt, larg, cdf, cdfMinimo, totalPixeis));
 
-        return equalizedImage;
+        return res;
     }
 
-    private static class HistogramTask extends RecursiveAction {
-        private final int[][] image;
-        private final int start, end, width;
-        private final AtomicIntegerArray atomicHist;
+    // Classe para dividir o histograma a meio recursivamente
+    private static class TarefaHistograma extends RecursiveAction {
+        private final int[][] img;
+        private final int inicio, fim, larg;
+        private final AtomicIntegerArray h;
 
-        HistogramTask(int[][] image, int start, int end, int width, AtomicIntegerArray atomicHist) {
-            this.image = image; this.start = start; this.end = end; this.width = width; this.atomicHist = atomicHist;
+        TarefaHistograma(int[][] img, int inicio, int fim, int larg, AtomicIntegerArray h) {
+            this.img = img; this.inicio = inicio; this.fim = fim; this.larg = larg; this.h = h;
         }
 
         @Override
         protected void compute() {
-            if ((end - start) <= THRESHOLD) {
-                for (int y = start; y < end; y++) {
-                    for (int x = 0; x < width; x++) {
-                        atomicHist.incrementAndGet(image[y][x]);
+            // Se o bloco for pequeno, processa direto
+            if ((fim - inicio) <= LIMITE_LINHAS) {
+                for (int y = inicio; y < fim; y++) {
+                    for (int x = 0; x < larg; x++) {
+                        h.incrementAndGet(img[y][x]);
                     }
                 }
             } else {
-                int mid = (start + end) / 2;
-                invokeAll(new HistogramTask(image, start, mid, width, atomicHist),
-                          new HistogramTask(image, mid, end, width, atomicHist));
+                // Senão parte a tarefa ao meio (Dividir para Conquistar)
+                int meio = (inicio + fim) / 2;
+                invokeAll(new TarefaHistograma(img, inicio, meio, larg, h),
+                          new TarefaHistograma(img, meio, fim, larg, h));
             }
         }
     }
 
-    private static class MapTask extends RecursiveAction {
-        private final int[][] image;
-        private final int[][] output;
-        private final int start, end, width, cdfMin, totalPixels;
-        private final int[] cdf;
+    // Classe para dividir o mapeamento final a meio recursivamente
+    private static class TarefaMapeamento extends RecursiveAction {
+        private final int[][] img;
+        private final int[][] out;
+        private final int inicio, fim, larg, cdfMin, totalPixeis;
+        private final int[] cdfMatriz;
 
-        MapTask(int[][] image, int[][] output, int start, int end, int width, int[] cdf, int cdfMin, int totalPixels) {
-            this.image = image; this.output = output; this.start = start; this.end = end;
-            this.width = width; this.cdf = cdf; this.cdfMin = cdfMin; this.totalPixels = totalPixels;
+        TarefaMapeamento(int[][] img, int[][] out, int inicio, int fim, int larg, int[] cdfMatriz, int cdfMin, int totalPixeis) {
+            this.img = img; this.out = out; this.inicio = inicio; this.fim = fim;
+            this.larg = larg; this.cdfMatriz = cdfMatriz; this.cdfMin = cdfMin; this.totalPixeis = totalPixeis;
         }
 
         @Override
         protected void compute() {
-            if ((end - start) <= THRESHOLD) {
-                for (int y = start; y < end; y++) {
-                    for (int x = 0; x < width; x++) {
-                        int val = image[y][x];
-                        output[y][x] = Math.round((float)(cdf[val] - cdfMin) / (totalPixels - cdfMin) * 255);
+            // Se o bloco for pequeno, faz as contas direto
+            if ((fim - inicio) <= LIMITE_LINHAS) {
+                for (int y = inicio; y < fim; y++) {
+                    for (int x = 0; x < larg; x++) {
+                        int val = img[y][x];
+                        out[y][x] = Math.round((float)(cdfMatriz[val] - cdfMin) / (totalPixeis - cdfMin) * 255);
                     }
                 }
             } else {
-                int mid = (start + end) / 2;
-                invokeAll(new MapTask(image, output, start, mid, width, cdf, cdfMin, totalPixels),
-                          new MapTask(image, output, mid, end, width, cdf, cdfMin, totalPixels));
+                // Partição recursiva das faixas de linhas
+                int meio = (inicio + fim) / 2;
+                invokeAll(new TarefaMapeamento(img, out, inicio, meio, larg, cdfMatriz, cdfMin, totalPixeis),
+                          new TarefaMapeamento(img, out, meio, fim, larg, cdfMatriz, cdfMin, totalPixeis));
             }
         }
     }

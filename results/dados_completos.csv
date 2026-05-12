@@ -1,0 +1,13 @@
+Imagem,Algoritmo,Threads,TempoMS,MemoriaMB
+pequena.jpg,ThreadsManual,1,10,68,17
+pequena.jpg,ThreadsManual,2,8,63,21
+pequena.jpg,ThreadsManual,4,4,85,6
+pequena.jpg,ThreadsManual,8,5,52,10
+media.jpg,ThreadsManual,1,32,39,46
+media.jpg,ThreadsManual,2,27,91,64
+media.jpg,ThreadsManual,4,29,34,82
+media.jpg,ThreadsManual,8,23,79,100
+grande.jpg,ThreadsManual,1,78,23,89
+grande.jpg,ThreadsManual,2,80,28,161
+grande.jpg,ThreadsManual,4,72,09,105
+grande.jpg,ThreadsManual,8,54,05,177

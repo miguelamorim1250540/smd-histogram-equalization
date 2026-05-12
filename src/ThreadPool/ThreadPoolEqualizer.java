@@ -7,30 +7,36 @@ import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicIntegerArray;
 
 public class ThreadPoolEqualizer implements HistogramEqualizer {
-    private final int numThreads;
+    private final int cores;
 
+    // Inicia com o numero total de cores do pc
     public ThreadPoolEqualizer() {
-        this.numThreads = Runtime.getRuntime().availableProcessors();
+        this.cores = Runtime.getRuntime().availableProcessors();
+    }
+
+    // Para conseguir variar nos testes
+    public ThreadPoolEqualizer(int cores) {
+        this.cores = cores;
     }
 
     @Override
-    public int[][] equalize(int[][] image) {
-        int height = image.length;
-        int width = image[0].length;
-        int totalPixels = height * width;
-        int rowsPerTask = Math.max(1, height / (numThreads * 4)); // Divide em mais blocos para melhor balanceamento
+    public int[][] equalize(int[][] imagem) {
+        int alt = imagem.length;
+        int larg = imagem[0].length;
+        int totalPixeis = alt * larg;
+        int tamBloco = Math.max(1, alt / (cores * 4)); 
 
-        AtomicIntegerArray atomicHist = new AtomicIntegerArray(256);
-        ExecutorService pool = Executors.newFixedThreadPool(numThreads);
+        AtomicIntegerArray hist = new AtomicIntegerArray(256);
+        ExecutorService pool = Executors.newFixedThreadPool(cores);
 
-        // --- FASE 1: Histograma Paralelo ---
-        for (int y = 0; y < height; y += rowsPerTask) {
-            final int startRow = y;
-            final int endRow = Math.min(height, y + rowsPerTask);
+        // Manda os blocos de linhas para o pool contar
+        for (int y = 0; y < alt; y += tamBloco) {
+            final int inicio = y;
+            final int fim = Math.min(alt, y + tamBloco);
             pool.execute(() -> {
-                for (int row = startRow; row < endRow; row++) {
-                    for (int col = 0; col < width; col++) {
-                        atomicHist.incrementAndGet(image[row][col]);
+                for (int row = inicio; row < fim; row++) {
+                    for (int col = 0; col < larg; col++) {
+                        hist.incrementAndGet(imagem[row][col]);
                     }
                 }
             });
@@ -43,34 +49,34 @@ public class ThreadPoolEqualizer implements HistogramEqualizer {
             Thread.currentThread().interrupt();
         }
 
-        // --- FASE 2: Histograma Acumulado (Sequencial) ---
+        // CDF sequencial
         int[] cdf = new int[256];
-        cdf[0] = atomicHist.get(0);
+        cdf[0] = hist.get(0);
         for (int i = 1; i < 256; i++) {
-            cdf[i] = cdf[i - 1] + atomicHist.get(i);
+            cdf[i] = cdf[i - 1] + hist.get(i);
         }
 
-        int cdfMin = 0;
+        int minCdf = 0;
         for (int i = 0; i < 256; i++) {
             if (cdf[i] > 0) {
-                cdfMin = cdf[i];
+                minCdf = cdf[i];
                 break;
             }
         }
 
-        // --- FASE 3: Mapeamento Paralelo ---
-        int[][] equalizedImage = new int[height][width];
-        ExecutorService pool2 = Executors.newFixedThreadPool(numThreads);
-        final int finalCdfMin = cdfMin;
+        // Segundo pool para remapear os pixeis
+        int[][] res = new int[alt][larg];
+        ExecutorService pool2 = Executors.newFixedThreadPool(cores);
+        final int cdfMinimo = minCdf;
 
-        for (int y = 0; y < height; y += rowsPerTask) {
-            final int startRow = y;
-            final int endRow = Math.min(height, y + rowsPerTask);
+        for (int y = 0; y < alt; y += tamBloco) {
+            final int inicio = y;
+            final int fim = Math.min(alt, y + tamBloco);
             pool2.execute(() -> {
-                for (int row = startRow; row < endRow; row++) {
-                    for (int col = 0; col < width; col++) {
-                        int val = image[row][col];
-                        equalizedImage[row][col] = Math.round((float)(cdf[val] - finalCdfMin) / (totalPixels - finalCdfMin) * 255);
+                for (int row = inicio; row < fim; row++) {
+                    for (int col = 0; col < larg; col++) {
+                        int val = imagem[row][col];
+                        res[row][col] = Math.round((float)(cdf[val] - cdfMinimo) / (totalPixeis - cdfMinimo) * 255);
                     }
                 }
             });
@@ -83,6 +89,6 @@ public class ThreadPoolEqualizer implements HistogramEqualizer {
             Thread.currentThread().interrupt();
         }
 
-        return equalizedImage;
+        return res;
     }
 }

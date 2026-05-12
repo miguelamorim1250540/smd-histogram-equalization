@@ -7,76 +7,87 @@ import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.atomic.AtomicIntegerArray;
 
 public class CompletableFutureEqualizer implements HistogramEqualizer {
-    private final int numThreads;
+    private final int cores;
 
+    // Usa os cores todos por defeito
     public CompletableFutureEqualizer() {
-        this.numThreads = Runtime.getRuntime().availableProcessors();
+        this.cores = Runtime.getRuntime().availableProcessors();
+    }
+
+    // Para o script conseguir mudar os cores nos testes
+    public CompletableFutureEqualizer(int cores) {
+        this.cores = cores;
     }
 
     @Override
-    public int[][] equalize(int[][] image) {
-        int height = image.length;
-        int width = image[0].length;
-        int totalPixels = height * width;
-        int rowsPerTask = Math.max(1, height / numThreads);
+    public int[][] equalize(int[][] imagem) {
+        int alt = imagem.length;
+        int larg = imagem[0].length;
+        int totalPixeis = alt * larg;
+        int saltoLinhas = Math.max(1, alt / cores);
 
-        AtomicIntegerArray atomicHist = new AtomicIntegerArray(256);
-        List<CompletableFuture<Void>> histFutures = new ArrayList<>();
+        // Array atomico para nao dar asneira na contagem das threads
+        AtomicIntegerArray hist = new AtomicIntegerArray(256);
+        List<CompletableFuture<Void>> listaHist = new ArrayList<>();
 
-        // 1. Disparar tarefas assíncronas para o histograma
-        for (int i = 0; i < numThreads; i++) {
-            final int startRow = i * rowsPerTask;
-            final int endRow = (i == numThreads - 1) ? height : startRow + rowsPerTask;
+        // Lança as tarefas assincronas para contar os pixeis
+        for (int i = 0; i < cores; i++) {
+            final int id = i;
+            final int inicio = id * saltoLinhas;
+            final int fim = (id == cores - 1) ? alt : inicio + saltoLinhas;
 
-            histFutures.add(CompletableFuture.runAsync(() -> {
-                for (int y = startRow; y < endRow; y++) {
-                    for (int x = 0; x < width; x++) {
-                        atomicHist.incrementAndGet(image[y][x]);
+            listaHist.add(CompletableFuture.runAsync(() -> {
+                for (int y = inicio; y < fim; y++) {
+                    for (int x = 0; x < larg; x++) {
+                        hist.incrementAndGet(imagem[y][x]);
                     }
                 }
             }));
         }
 
-        // 2. Encadeamento assíncrono: Esperar histogramas -> Processar CDF -> Mapear Imagem
-        int[][] equalizedImage = new int[height][width];
+        int[][] res = new int[alt][larg];
 
-        CompletableFuture.allOf(histFutures.toArray(new CompletableFuture[0]))
+        // Quando a contagem acabar, faz a CDF e depois o mapeamento
+        CompletableFuture.allOf(listaHist.toArray(new CompletableFuture[0]))
             .thenApply(v -> {
-                int[] cdf = new int[256];
-                cdf[0] = atomicHist.get(0);
+                int[] cdfLocal = new int[256];
+                cdfLocal[0] = hist.get(0);
                 for (int j = 1; j < 256; j++) {
-                    cdf[j] = cdf[j - 1] + atomicHist.get(j);
+                    cdfLocal[j] = cdfLocal[j - 1] + hist.get(j);
                 }
-                return cdf;
+                return cdfLocal;
             })
             .thenAccept(cdf -> {
-                int cdfMin = 0;
+                int minCdf = 0;
                 for (int i = 0; i < 256; i++) {
                     if (cdf[i] > 0) {
-                        cdfMin = cdf[i];
+                        minCdf = cdf[i];
                         break;
                     }
                 }
 
-                List<CompletableFuture<Void>> mapFutures = new ArrayList<>();
-                final int finalCdfMin = cdfMin;
+                List<CompletableFuture<Void>> listaMap = new ArrayList<>();
+                final int cdfMinimo = minCdf;
 
-                for (int i = 0; i < numThreads; i++) {
-                    final int startRow = i * rowsPerTask;
-                    final int endRow = (i == numThreads - 1) ? height : startRow + rowsPerTask;
+                // Divide o mapeamento final por fatias
+                for (int i = 0; i < cores; i++) {
+                    final int id = i;
+                    final int inicio = id * saltoLinhas;
+                    final int fim = (id == cores - 1) ? alt : inicio + saltoLinhas;
 
-                    mapFutures.add(CompletableFuture.runAsync(() -> {
-                        for (int y = startRow; y < endRow; y++) {
-                            for (int x = 0; x < width; x++) {
-                                int val = image[y][x];
-                                equalizedImage[y][x] = Math.round((float)(cdf[val] - finalCdfMin) / (totalPixels - finalCdfMin) * 255);
+                    listaMap.add(CompletableFuture.runAsync(() -> {
+                        for (int y = inicio; y < fim; y++) {
+                            for (int x = 0; x < larg; x++) {
+                                int val = imagem[y][x];
+                                res[y][x] = Math.round((float)(cdf[val] - cdfMinimo) / (totalPixeis - cdfMinimo) * 255);
                             }
                         }
                     }));
                 }
-                CompletableFuture.allOf(mapFutures.toArray(new CompletableFuture[0])).join();
-            }).join(); // Bloqueio final estritamente necessário para garantir o retorno dos dados da imagem
+                // Espera que o mapeamento acabe
+                CompletableFuture.allOf(listaMap.toArray(new CompletableFuture[0])).join();
+            }).join(); // Bloqueio final obrigatorio para nao retornar a matriz vazia
 
-        return equalizedImage;
+        return res;
     }
 }

@@ -4,44 +4,44 @@ import core.HistogramEqualizer;
 
 public class SequentialEqualizer implements HistogramEqualizer {
     @Override
-    public int[][] equalize(int[][] image) {
-        int height = image.length;
-        int width = image[0].length; // Correção de segurança para matrizes
-        int totalPixels = height * width;
+    public int[][] equalize(int[][] imagem) {
+        int alt = imagem.length;
+        int larg = imagem[0].length; 
+        int totalPixeis = alt * larg;
 
-        // Fase 1: Calcular Histograma
-        int[] histogram = new int[256];
-        for (int y = 0; y < height; y++) {
-            for (int x = 0; x < width; x++) {
-                histogram[image[y][x]]++;
+        // Contagem simples dos tons de cinza
+        int[] hist = new int[256];
+        for (int y = 0; y < alt; y++) {
+            for (int x = 0; x < larg; x++) {
+                hist[imagem[y][x]]++;
             }
         }
 
-        // Fase 2: Calcular Histograma Acumulado (CDF)
+        // Fazer a soma acumulada (CDF)
         int[] cdf = new int[256];
-        cdf[0] = histogram[0];
+        cdf[0] = hist[0];
         for (int i = 1; i < 256; i++) {
-            cdf[i] = cdf[i - 1] + histogram[i];
+            cdf[i] = cdf[i - 1] + hist[i];
         }
 
-        // Encontrar o menor valor diferente de zero na CDF
-        int cdfMin = 0;
+        // Descobrir o primeiro valor maior que zero
+        int minCdf = 0;
         for (int i = 0; i < 256; i++) {
             if (cdf[i] > 0) {
-                cdfMin = cdf[i];
+                minCdf = cdf[i];
                 break;
             }
         }
 
-        // Fase 3: Mapeamento dos novos píxeis
-        int[][] equalizedImage = new int[height][width];
-        for (int y = 0; y < height; y++) {
-            for (int x = 0; x < width; x++) {
-                int val = image[y][x];
-                equalizedImage[y][x] = Math.round((float)(cdf[val] - cdfMin) / (totalPixels - cdfMin) * 255);
+        // Aplicar a formula para criar a imagem final
+        int[][] res = new int[alt][larg];
+        for (int y = 0; y < alt; y++) {
+            for (int x = 0; x < larg; x++) {
+                int val = imagem[y][x];
+                res[y][x] = Math.round((float)(cdf[val] - minCdf) / (totalPixeis - minCdf) * 255);
             }
         }
 
-        return equalizedImage;
+        return res;
     }
 }

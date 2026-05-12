@@ -4,88 +4,94 @@ import core.HistogramEqualizer;
 import java.util.concurrent.atomic.AtomicIntegerArray;
 
 public class ExplicitThreadEqualizer implements HistogramEqualizer {
-    private final int numThreads;
+    private final int cores;
 
+    // Construtor normal para correr com os nucleos todos
     public ExplicitThreadEqualizer() {
-        // Usa por defeito o número de núcleos lógicos do teu processador
-        this.numThreads = Runtime.getRuntime().availableProcessors();
+        this.cores = Runtime.getRuntime().availableProcessors();
+    }
+
+    // Construtor para forcar o numero de threads nos testes
+    public ExplicitThreadEqualizer(int cores) {
+        this.cores = cores;
     }
 
     @Override
-    public int[][] equalize(int[][] image) {
-        int height = image.length;
-        int width = image[0].length;
-        int totalPixels = height * width;
-        int rowsPerThread = height / numThreads;
+    public int[][] equalize(int[][] imagem) {
+        int alt = imagem.length;
+        int larg = imagem.length;
+        int totalPixeis = alt * larg;
+        int linhasPorThread = alt / cores;
 
-        // --- FASE 1: Histograma Paralelo com Atómicos ---
-        AtomicIntegerArray atomicHist = new AtomicIntegerArray(256);
-        Thread[] threads = new Thread[numThreads];
+        // Array atomico para nao dar asneira com as escritas concorrentes
+        AtomicIntegerArray hist = new AtomicIntegerArray(256);
+        Thread[] t = new Thread[cores];
 
-        for (int i = 0; i < numThreads; i++) {
-            final int threadId = i;
-            final int startRow = threadId * rowsPerThread;
-            final int endRow = (threadId == numThreads - 1) ? height : startRow + rowsPerThread;
+        // Lança as threads para contar os pixeis por fatias
+        for (int i = 0; i < cores; i++) {
+            final int id = i;
+            final int inicio = id * linhasPorThread;
+            final int fim = (id == cores - 1) ? alt : inicio + linhasPorThread;
 
-            threads[i] = new Thread(() -> {
-                for (int y = startRow; y < endRow; y++) {
-                    for (int x = 0; x < width; x++) {
-                        int pixelVal = image[y][x];
-                        atomicHist.incrementAndGet(pixelVal);
+            t[id] = new Thread(() -> {
+                for (int y = inicio; y < fim; y++) {
+                    for (int x = 0; x < larg; x++) {
+                        int pixel = imagem[y][x];
+                        hist.incrementAndGet(pixel);
                     }
                 }
             });
-            threads[i].start();
+            t[id].start();
         }
 
-        // Barreira de Sincronização: Esperar pelo fim da contagem
+        // Bloqueio obrigatorio para esperar pelo histograma
         try {
-            for (Thread t : threads) t.join();
+            for (Thread thread : t) thread.join();
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
         }
 
-        // --- FASE 2: Histograma Acumulado (Sequencial por Natureza) ---
+        // Calcula a cdf acumulada em sequencial puro
         int[] cdf = new int[256];
-        cdf[0] = atomicHist.get(0);
+        cdf[0] = hist.get(0);
         for (int i = 1; i < 256; i++) {
-            cdf[i] = cdf[i - 1] + atomicHist.get(i);
+            cdf[i] = cdf[i - 1] + hist.get(i);
         }
 
-        int cdfMin = 0;
+        int cdfMinimo = 0;
         for (int i = 0; i < 256; i++) {
             if (cdf[i] > 0) {
-                cdfMin = cdf[i];
+                cdfMinimo = cdf[i];
                 break;
             }
         }
 
-        // --- FASE 3: Mapeamento Paralelo ---
-        int[][] equalizedImage = new int[height][width];
-        final int finalCdfMin = cdfMin;
+        // Mapeia os novos valores para a matriz final
+        int[][] res = new int[alt][larg];
+        final int minCdf = cdfMinimo;
 
-        for (int i = 0; i < numThreads; i++) {
-            final int startRow = i * rowsPerThread;
-            final int endRow = (i == numThreads - 1) ? height : startRow + rowsPerThread;
+        for (int i = 0; i < cores; i++) {
+            final int inicio = i * linhasPorThread;
+            final int fim = (i == cores - 1) ? alt : inicio + linhasPorThread;
 
-            threads[i] = new Thread(() -> {
-                for (int y = startRow; y < endRow; y++) {
-                    for (int x = 0; x < width; x++) {
-                        int val = image[y][x];
-                        equalizedImage[y][x] = Math.round((float)(cdf[val] - finalCdfMin) / (totalPixels - finalCdfMin) * 255);
+            t[i] = new Thread(() -> {
+                for (int y = inicio; y < fim; y++) {
+                    for (int x = 0; x < larg; x++) {
+                        int val = imagem[y][x];
+                        res[y][x] = Math.round((float)(cdf[val] - minCdf) / (totalPixeis - minCdf) * 255);
                     }
                 }
             });
-            threads[i].start();
+            t[i].start();
         }
 
-        // Segunda Barreira de Sincronização: Esperar pelo fim do mapeamento
+        // Espera pelo fim do mapeamento antes de devolver a imagem
         try {
-            for (Thread t : threads) t.join();
+            for (Thread thread : t) thread.join();
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
         }
 
-        return equalizedImage;
+        return res;
     }
 }
